@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-crimson: #c81018;
+  --color-crimson-dark: #9e0c12;
+  --color-basalt: #141517;
+  --color-basalt-soft: #1d1f22;
+  --color-concrete: #f5f5f3;
+  --color-concrete-border: #e4e4e0;
+  --color-steel: #5f6368;
+  --color-whatsapp: #15803d;
+  --color-whatsapp-hover: #166534;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 84px;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle industrial grid overlay */
+.bg-industrial-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-light-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 21, 23, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 21, 23, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
